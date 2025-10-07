@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    border: 7px solid rgb(235, 54, 54);
+    background-color: rgb(170, 197, 197);
+    justify-content: center;
+    align-items: center;
+}
+
+.heading {
+   
+    text-align: center;
+    background: white;
+    border: 4px solid red;
+    border-radius: 15px;
+    box-shadow: 8px 8px 5px purple;
+    padding: 6vh 2vw;            /* responsive padding */
+    width: 90%;   
+    height:200px;
+    max-width: 400px;        /* prevents it from growing too large */
+ font-weight: bold;
+ margin:10px auto;
+
+}
+
+section {
+    height:600px;
+    border: 7px solid green;
+            
+    justify-content: space-around;
+
+    gap: 20px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns:repeat(2, 1fr) ;
+    
+}
+    
+
+
+.Address,
+
+.offer
+{
+    background: white;
+    border: 4px solid red;
+    border-radius: 15px;
+    box-shadow: 8px 8px 5px purple;
+    padding: 8vh 2vw;            /* responsive padding */
+    width: 70%;              /* flexible width */
+    max-width: 200px;        /* prevents it from growing too large */
+ font-weight: bold;
+    
+}
+
+.emptybox, .feedback {
+    
+    
+    background: white;
+    border: 4px solid red;
+    border-radius: 15px;
+    box-shadow: 8px 8px 5px purple;
+    padding: 8vh 2vw;            /* responsive padding */
+    width: 70%;   
+    
+    max-width: 200px;        /* prevents it from growing too large */
+    margin-left: auto;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    
+
+}
+.feedback #click{
+    background-color: rgb(237, 50, 50);
+    
+}
+.menu{
+    border:4px solid blue;
+margin:20px auto;
+width:150%;
+max-width:570px;
+ 
+}
+.menu .heading2{
+    background-color: green;
+    color:red;
+    text-align: center;
+
+}
+
+.menu1{
+background-color: yellow;
+padding: 5vh 1vw;            
+text-align: center;
+border:1px solid green;
+
+
+
+
+
+}
+
+.menu2{
+background-color: yellow;
+padding:5vh 1vw;
+text-align: center;
+border:1px solid green;
+
+}
+.menu1 h3,.menu2 h3 ,.menu3 h3{
+   
+    border-bottom: 1px solid black;
+
+}
+.menu3{
+    text-align: center;
+   background-color: yellow;
+    border:20px solid green;
+    line-height: 20px;
+
+    
+     padding:40px;
+     
+    
+}
+
+
+.menu-flex{
+    display:flex;
+
+    line-height: 40px;
+    justify-content: space-between;
+    gap:2px;
+    width:100%;
+    max-width: 900px;
+    
+
+}
+.excitingoffer {
+
+position: fixed;
+bottom: 50px;
+left:50%;
+transform: translateX(-50%);
+background-color: #0c6018;
+    color: white;
+    padding: 20px ;
+    border-radius: 10px;
+     border: 7px solid red;
+    text-align: center;
+    
+ 
+   
+}
